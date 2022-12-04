@@ -42,3 +42,14 @@
       <li><a href="https://github.com/Every-CS/CS-Tech-Interview/wiki/캐시메모리에-대해-설명해주세요.">캐시메모리에 대해 설명해주세요.<a/></li>
     </ul>
   </details>
+
+  </ul>
+<h1>Part 4. Web</h1>
+  <details>
+    <summary>
+      🌎 Browser
+    </summary>
+    <ul>
+      <li><a href="https://github.com/Every-CS/CS-Tech-Interview/wiki/브라우저-동작-방법에-대해-설명해주세요.">브라우저 동작 방법에 대해 설명해주세요.<a/></li>
+    </ul>
+  </details>

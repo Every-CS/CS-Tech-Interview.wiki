@@ -33,7 +33,8 @@
 - Wiki 관리 : @import-max
 
 - Reference
-
+'''
 [타 CS 스터디](https://special-may-c46.notion.site/bddd276a4caf43d381afb604febd1841?v=c4b14b0c61d14fb9a8a22f77dfaae7f0)
 <br/>
 [Tech Interview](https://gyoogle.dev/blog/)
+'''

@@ -13,7 +13,7 @@
       <li><a href="https://github.com/Every-CS/CS-Tech-Interview/wiki/OSI-7계층에-대해-아는대로-설명해주세요.">OSI 7계층에 대해 아는대로 설명해주세요.<a/></li>
       <li><a href="https://github.com/Every-CS/CS-Tech-Interview/wiki/TCP와-UDP의-특징-및-차이에-대해-설명해주세요.">TCP와 UDP의 특징 및 차이에 대해 설명해주세요.<a/></li>
       <li><a href="https://github.com/Every-CS/CS-Tech-Interview/wiki/쿠키와-세션의-특징-및-차이에-대해-설명해주세요.">쿠키와 세션의 특징 및 차이에 대해 설명해주세요.<a/></li>
-      <li><a href="https://github.com/Every-CS/CS-Tech-Interview/wiki/쿠키와-세션의-특징-및-차이에-대해-설명해주세요.">DNS는 무엇이고, 어떻게 동작하는지 설명해주세요.<a/></li>
+      <li><a href="https://github.com/Every-CS/CS-Tech-Interview/issues/12">DNS는 무엇이고, 어떻게 동작하는지 설명해주세요.<a/></li>
     </ul>
   </details>
   <details>
@@ -54,5 +54,15 @@
     <ul>
       <li><a href="https://github.com/Every-CS/CS-Tech-Interview/wiki/브라우저-동작-방법에-대해-설명해주세요.">브라우저 동작 방법에 대해 설명해주세요.<a/></li>
       <li><a href="https://github.com/Every-CS/CS-Tech-Interview/issues/9">HTTP와 HTTPS 동작과정 설명해주세요.<a/></li>
+    </ul>
+  </details>
+
+<h1>Part 5. Database</h1>
+  <details>
+    <summary>
+      🛒 Database
+    </summary>
+    <ul>
+      <li><a href="https://github.com/Every-CS/CS-Tech-Interview/issues/10">SQL과 NOSQL의 차이에 대해 설명해주세요.<a/></li>
     </ul>
   </details>
